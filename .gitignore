@@ -1,0 +1,7 @@
+figures/out/
+data/raw/
+results/stocks_rows.npz
+results/yop_all_sample.parquet
+__pycache__/
+*.pyc
+.DS_Store

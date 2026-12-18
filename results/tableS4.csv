@@ -1,0 +1,9 @@
+Oil palm ledger set,Carbon estimate,L0 DeDuCE,L1 root-corrected,C(5),Realised 2023,Rotation mean,C(20)
+all strata,Central estimate (routes 2 and 3),"4,417","4,863","5,756 (+30%; +18%)","5,309 (+20%; +9%)","5,350 (+21%; +10%)","4,962 (+12%; +2%)"
+well-attributed,Central estimate (routes 2 and 3),"4,104","4,462","5,188 (+26%; +16%)","4,784 (+17%; +7%)","4,861 (+18%; +9%)","4,552 (+11%; +2%)"
+all strata,Route 2: Landsat–GEDI height + lidar model,"4,417","4,863","5,716 (+29%; +18%)","5,310 (+20%; +9%)","5,366 (+21%; +10%)","5,016 (+14%; +3%)"
+well-attributed,Route 2: Landsat–GEDI height + lidar model,"4,104","4,462","5,170 (+26%; +16%)","4,800 (+17%; +8%)","4,889 (+19%; +10%)","4,610 (+12%; +3%)"
+all strata,Route 3: GEDI L4A biomass,"4,417","4,863","5,781 (+31%; +19%)","5,302 (+20%; +9%)","5,336 (+21%; +10%)","4,913 (+11%; +1%)"
+well-attributed,Route 3: GEDI L4A biomass,"4,104","4,462","5,198 (+27%; +16%)","4,767 (+16%; +7%)","4,841 (+18%; +9%)","4,501 (+10%; +1%)"
+all strata,Route 1: Meta height + lidar model (lowest carbon),"4,417","4,863","6,287 (+42%; +29%)","6,019 (+36%; +24%)","6,051 (+37%; +24%)","5,848 (+32%; +20%)"
+well-attributed,Route 1: Meta height + lidar model (lowest carbon),"4,104","4,462","5,606 (+37%; +26%)","5,365 (+31%; +20%)","5,414 (+32%; +21%)","5,251 (+28%; +18%)"
