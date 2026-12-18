@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rerun the analysis from data/ and redraw every figure (about 15 minutes on a laptop; 16 GB memory for the converted plots).
+# Rerun the analysis from data/ and redraw every figure (about 15 minutes; about 12 GB of memory for the converted plots).
 # Results are written to results/, figures to figures/out/.
 set -e
 cd "$(dirname "$0")/analysis"

@@ -13,7 +13,7 @@ On the published inputs the results and tables are identical to those in the man
 
 ```bash
 pip install -r requirements.txt      # Python 3.11 or later
-./run_all.sh                         # about 25 minutes; the converted-plot steps need about 12 GB of memory
+./run_all.sh                         # about 15 minutes; the converted-plot steps need about 12 GB of memory
 ```
 
 Results are written to `results/` and figures to `figures/out/`. Rendered figures are not stored in the repository.

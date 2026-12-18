@@ -23,7 +23,7 @@ x = H[H['mask'].isin(['palm_ind', 'palm_sh']) & (H.cls != 'none')]
 s = x.groupby(['iso', 'year', 'cls']).pv.sum().unstack('cls').fillna(0) * 0.09     # 30 m pixels -> ha
 d = P.groupby(['iso', 'year']).agg(area=('area', 'sum'), q=('q', 'mean'))
 M = d.join(s, how='outer').fillna(0).reset_index(); M['crop'] = 'palm'
-M['sample_all'] = M[['primary', 'other', 'sparse']].sum(1)
+M['sample_all'] = M[['primary', 'other', 'sparse']].sum(axis=1)
 M.to_csv(RES + 'coverage_country_year.csv', index=False)
 m = M[M.year <= 2019]
 g = m.groupby('iso')[['area', 'primary', 'sample_all']].sum().sort_values('area', ascending=False)
