@@ -100,6 +100,7 @@ and no data missing). Produced by `extraction/treemap_sample.py`.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data derived in this work (`data/cells`, `data/model`, `data/plots`, `results`): CC BY 4.0.
+Code: MIT (`LICENSE`). Data derived in this work (`data/cells`, `data/model`, `results`): CC BY 4.0.
+The converted-plot sample in `data/plots` is a subsample of the TreeMap oil palm expansion map and keeps its CC BY-NC 4.0 licence.
 Third-party inputs keep the terms of their sources: DeDuCE, TreeMap, Global Forest Change, GLCLU, the global oil palm map, the
 Meta and Landsat-GEDI canopy height maps, GEDI, Natural Earth and FAOSTAT.
